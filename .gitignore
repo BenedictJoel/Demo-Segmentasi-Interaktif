@@ -1,0 +1,23 @@
+# ==== Data & model weights (jangan di-commit; simpan di Google Drive) ====
+Dataset/
+work/
+*.nii
+*.nii.gz
+*.pth
+*.pt
+# hasil/output demo
+results_*/
+*_pred.nii.gz
+*.png
+# kode & checkpoint pihak ketiga (diunduh terpisah)
+SAM-Med3D/
+ckpt/
+# environment Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+# editor / OS
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
