@@ -25,12 +25,12 @@ Jalankan di **Command Prompt (cmd)**:
 **1. Clone repo kode ini + unduh weights & data dari Google Drive.**
 
 ```
-git clone https://github.com/<USERNAME>/<NAMA_REPO>.git D:\Joel
+git clone https://github.com/BenedictJoel/Demo-Segmentasi-Interaktif.git 
 ```
 
 Lalu unduh dua folder dari Google Drive dan letakkan di `D:\Joel`:
 
-> **Google Drive (weights + data):** `<GANTI_DENGAN_LINK_DRIVE>`
+> **Google Drive (weights + data):** `https://drive.google.com/drive/folders/1T6JkA73N2Xk5XLARfvMSjUFGMCGXMpY8?usp=sharing`
 
 | Dari Drive | Taruh di |
 |---|---|
